@@ -22,14 +22,14 @@ export default function About() {
               climbed back out of that rabbit hole.
             </p>
             <p>
-              What I enjoy most is the problem-solving part — sitting with a feature
+              What I enjoy most is the problem-solving part - sitting with a feature
               until I actually understand what it should do, then figuring out why
               my first attempt at it doesn't work. Full stack development suits that;
               I like not being boxed into just the frontend or just the backend, and
               having to think about how both sides talk to each other.
             </p>
             <p>
-              I'm still early in my career and I know I have a lot left to learn — but
+              I'm still early in my career and I know I have a lot left to learn - but
               what stays consistent is that I'd rather spend extra time getting
               something to actually hold up than ship something that just barely
               works for a demo.
