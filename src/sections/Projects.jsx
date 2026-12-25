@@ -4,16 +4,21 @@ import { projects } from "../data/projects.js";
 
 export default function Projects() {
   return (
-    <section id="projects" className="section">
+    <section id="projects" className="section projects">
       <div className="container">
         <SectionHeading
-          eyebrow="Projects"
-          title="Things I've built"
-          subtitle="Two full stack MERN projects, built end-to-end — from database schema to the interface."
+          index="03"
+          eyebrow="Selected Work"
+          title={
+            <>
+              Things I&rsquo;ve <em>built</em>, end to end.
+            </>
+          }
+          subtitle="Three full stack projects — from database schema and REST APIs to the interface people use."
         />
         <div className="projects-list">
           {projects.map((project, i) => (
-            <ProjectCard project={project} key={project.id} reverse={i % 2 === 1} />
+            <ProjectCard project={project} index={i} key={project.id} />
           ))}
         </div>
       </div>

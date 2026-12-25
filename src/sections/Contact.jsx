@@ -1,4 +1,3 @@
-//Contact.jsx
 import { useState } from "react";
 import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
@@ -46,17 +45,22 @@ export default function Contact() {
     <section id="contact" className="section section-alt">
       <div className="container">
         <SectionHeading
+          index="08"
           eyebrow="Contact"
-          title="Let's talk"
-          subtitle="Open to Software Development and Full Stack opportunities, internships, and hackathon teams."
+          title={
+            <>
+              Let&rsquo;s build something <em>together</em>.
+            </>
+          }
+          subtitle="Open to Software Development and Full Stack opportunities, internships and hackathon teams."
         />
 
         <div className="contact-grid">
           <motion.div
-            className="contact-info-card"
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.4 }}
+            className="contact-info"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, ease: "easeOut" }}
           >
             <div className="contact-info-row">
@@ -64,7 +68,7 @@ export default function Contact() {
                 <FiMail size={17} />
               </span>
               <div>
-                <div className="contact-info-label">Email</div>
+                <div className="contact-info-label mono">Email</div>
                 <a className="contact-info-value" href="mailto:mirudulait@gmail.com">
                   mirudulait@gmail.com
                 </a>
@@ -75,9 +79,9 @@ export default function Contact() {
                 <FiPhone size={17} />
               </span>
               <div>
-                <div className="contact-info-label">Phone</div>
-                <a className="contact-info-value" href="tel:9342034934">
-                  93420 34934
+                <div className="contact-info-label mono">Phone</div>
+                <a className="contact-info-value" href="tel:+919342034934">
+                  +91 93420 34934
                 </a>
               </div>
             </div>
@@ -86,7 +90,7 @@ export default function Contact() {
                 <FiGithub size={17} />
               </span>
               <div>
-                <div className="contact-info-label">GitHub</div>
+                <div className="contact-info-label mono">GitHub</div>
                 <a
                   className="contact-info-value"
                   href="https://github.com/MirudulaS"
@@ -102,7 +106,7 @@ export default function Contact() {
                 <FiLinkedin size={17} />
               </span>
               <div>
-                <div className="contact-info-label">LinkedIn</div>
+                <div className="contact-info-label mono">LinkedIn</div>
                 <a
                   className="contact-info-value"
                   href="https://www.linkedin.com/in/mirudulas/"
@@ -118,10 +122,10 @@ export default function Contact() {
           <motion.form
             className="contact-form"
             onSubmit={handleSubmit}
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.4 }}
-            transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.5, ease: "easeOut", delay: 0.08 }}
           >
             <div className="form-row">
               <div className="form-field">
@@ -176,18 +180,13 @@ export default function Contact() {
               />
             </div>
 
-            <Button
-              type="submit"
-              variant="primary"
-              icon={FiSend}
-              disabled={status === "sending"}
-            >
+            <Button type="submit" variant="primary" icon={FiSend} disabled={status === "sending"}>
               {status === "sending" ? "Sending..." : "Send Message"}
             </Button>
 
             {status === "success" && (
               <p className="form-status success" role="status">
-                Message sent — thank you! I'll get back to you soon.
+                Message sent — thank you! I&rsquo;ll get back to you soon.
               </p>
             )}
             {status === "error" && (

@@ -28,7 +28,9 @@ export const skillGroups = [
   {
     id: "database",
     title: "Database",
-    items: [{ name: "SQL" }],
+    items: [{ name: "SQL" },
+      {name: "Mongodb"},
+    ],
   },
   {
     id: "tools",

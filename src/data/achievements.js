@@ -14,4 +14,14 @@ export const achievements = [
     title: "Nhide Hackathon",
     type: "Hackathon",
   },
+  {
+    id: "tata-imagination",
+    title: "Tata Imagination",
+    type: "Hackathon",
+  },
+  {
+    id: "build-with-bharat",
+    title: "Build with Bharat",
+    type: "Hackathon",
+  },
 ];

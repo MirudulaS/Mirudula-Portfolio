@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-export default function SkillCard({ group, delay = 0 }) {
+export default function SkillCard({ group, index = 0, delay = 0 }) {
   return (
     <motion.div
       className="skill-card"
@@ -9,12 +9,17 @@ export default function SkillCard({ group, delay = 0 }) {
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.5, delay, ease: "easeOut" }}
     >
-      <h3>{group.title}</h3>
-      {group.items.map((item) => (
-        <div className="skill-row" key={item.name}>
-          <span className="skill-name">{item.name}</span>
-        </div>
-      ))}
+      <div className="skill-card-top">
+        <span className="skill-index">{String(index + 1).padStart(2, "0")}</span>
+        <h3>{group.title}</h3>
+      </div>
+      <div className="skill-items">
+        {group.items.map((item) => (
+          <span className="skill-chip" key={item.name}>
+            {item.name}
+          </span>
+        ))}
+      </div>
     </motion.div>
   );
 }

@@ -4,7 +4,7 @@ export const education = [
     degree: "B.Tech, Information Technology",
     school: "Bannari Amman Institute of Technology",
     period: "2023 – 2027",
-    detail: "CGPA: 8.54",
+    detail: "CGPA: 8.46",
   },
   {
     id: "hsc",
